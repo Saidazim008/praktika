@@ -13,11 +13,39 @@ body {
 }
 
 .container {
-    max-width: 1200px;
-    position: relative;
-    /* absolute elementlar shu container ichida bo‘lishi uchun */
+    /* max-width: 1200px; */
+    display: flex;
+    flex-wrap: wrap;
     margin: auto;
-    /* xohlasangiz markazlashtiradi */
+}
+
+
+
+.course-item {
+    background-color: #4a5bdc;
+    border: 1px solid white;
+    border-radius: 12px;
+    height: 380px;
+    padding: 1rem;
+    text-align: start;
+    width: 220px;
+    color: white;
+}
+
+.courses {
+    background-color: #4a5bdc;
+    border: 1px solid white;
+    border-radius: 12px;
+    height: 300px;
+    padding: 1rem;
+    text-align: start;
+    width: 100px;
+    overflow: scroll;
+}
+
+.max-width {
+    max-width: 1200px;
+    margin: auto;
 }
 
 
@@ -149,139 +177,17 @@ main h1 {
 .course-list {
     display: flex;
     width: 100%;
-    position: relative;
+    align-items: flex-start;
+    overflow: hidden;
+
 }
 
-.course-item2 {
-    text-decoration: none;
-    color: #fff;
-    padding: 8px 18px;
-    border: 2px solid #fff;
-    border-radius: 6px;
-    text-align: start;
-    transition: 0.3s;
-    width: 50%;
-    flex-direction: column;
-    justify-content: start;
-    position: absolute;
-    left: 5%;
-    bottom: 74%;
-}
-
-
-.course-item3 {
-    text-decoration: none;
-    color: #fff;
-    padding: 8px 18px;
-    border: 2px solid #fff;
-    border-radius: 6px;
-    text-align: start;
-    transition: 0.3s;
-    width: 50%;
-    flex-direction: column;
-    justify-content: start;
-    position: absolute;
-    left: 5%;
-    bottom: 63%;
-}
-
-
-.course-item4 {
-    text-decoration: none;
-    color: #fff;
-    padding: 8px 18px;
-    border: 2px solid #fff;
-    border-radius: 6px;
-    text-align: start;
-    transition: 0.3s;
-    width: 65%;
-    flex-direction: column;
-    justify-content: start;
-    position: absolute;
-    left: 5%;
-    bottom: 36%;
-}
-
-
-.course-item5 {
-    text-decoration: none;
-    color: #fff;
-    padding: 8px 18px;
-    border: 2px solid #fff;
-    border-radius: 6px;
-    text-align: start;
-    transition: 0.3s;
-    width: 31%;
-    flex-direction: column;
-    justify-content: start;
-    position: absolute;
-    left: 5%;
-    bottom: 25%;
-}
-
-.course-item6 {
-    text-decoration: none;
-    color: #fff;
-    padding: 8px 18px;
-    border: 2px solid #fff;
-    border-radius: 6px;
-    text-align: start;
-    transition: 0.3s;
-    width: 50%;
-    flex-direction: column;
-    justify-content: start;
-    position: absolute;
-    left: 5%;
-    bottom: 14%;
-}
-
-.course-item7 {
-    text-decoration: none;
-    color: #fff;
-    padding: 8px 18px;
-    border: 2px solid #fff;
-    border-radius: 6px;
-    text-align: start;
-    transition: 0.3s;
-    width: 60%;
-    flex-direction: column;
-    justify-content: start;
-    position: absolute;
-    left: 5%;
-    bottom: 3%;
-}
-
-
-.course-item1:hover {
-    background: #fff;
-    color: #4a5bdc;
-}
-
-.course-item2:hover,
-.course-item3:hover,
-.course-item4:hover,
-.course-item5:hover,
-.course-item6:hover,
-.course-item7:hover {
+.course-item:hover {
     background: #fff;
     color: #4a5bdc;
 }
 
 
-.course-item1 {
-    text-decoration: none;
-    color: #fff;
-    padding: 8px 18px;
-    border: 2px solid #fff;
-    border-radius: 6px;
-    text-align: start;
-    flex-direction: column;
-    justify-content: start;
-    width: 60%;
-    position: absolute;
-    left: 5%;
-    bottom: 48%;
-}
 
 .box {
     width: 250px;
@@ -307,6 +213,13 @@ main h1 {
     line-height: 1.4;
     color: white;
     position: relative;
+
+
+}
+
+.footer .btn {
+    align-items: flex-start;
+
 }
 
 .text {
@@ -314,18 +227,17 @@ main h1 {
 }
 
 .btn {
-    width: 300px;
-    height: 50px;
-    color: white;
     background-color: #4a5bdc;
-    border-radius: 5px;
+    border: none;
     border: 1px solid white;
-    font-size: 20px;
-    cursor: pointer;
-    position: absolute;
+    border-radius: 10px;
     bottom: 15px;
-    left: 35%;
-    transform: translateX(-50%);
+    color: white;
+    font-weight: 500;
+    left: 15px;
+    padding: 16px;
+    position: absolute;
+    transition: all .4s ease;
 
 }
 
@@ -376,6 +288,41 @@ main h1 {
     text-align: start;
 }
 
+
+.menu-box {
+    width: 260px;
+    background: #3f51e3;
+    padding: 20px;
+    border-radius: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: flex-start;
+}
+
+.menu-box button {
+    background: transparent;
+    border: 2px solid #fff;
+    color: #fff;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 16px;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.menu-box button {
+    margin: 0;
+    line-height: 1;
+    display: flex;
+    align-items: flex-end;
+}
+
+.menu-box button:hover {
+    background: #fff;
+    color: #3f51e3;
+}
 
 
 .salom2 {
@@ -563,9 +510,18 @@ main h1 {
 .KURS {
     display: flex;
     justify-content: space-between;
-    gap: 10PX;
+    gap: 10px;
 }
 
+
+.KURS1 {
+    display: flex;
+    justify-content: space-between;
+    width: 800px;
+    gap: 10px;
+}
+
+/* ? covrking */
 
 .coverking {
     width: 100%;
@@ -579,7 +535,9 @@ main h1 {
     line-height: 1.4;
     color: #4a5bdc;
     text-align: center;
-    margin-bottom: 100px;
+    margin-bottom: 80px;
+    margin-top: 20px;
+
 
 }
 
@@ -671,6 +629,14 @@ main h1 {
 
 
 
+
+
+.color1 {
+    color: white;
+}
+
+
+
 .vedio {
     width: 350px;
     height: 350px;
@@ -747,162 +713,186 @@ main h1 {
 .ruyxat {
     width: 100%;
     height: 100vh;
-    background-color: #0c27f3;
+    background-color: #4a5bdc;
     margin-top: 100px;
     color: #ffffff;
+    /* display: flex;
+    justify-content: space-between; */
+
+}
+
+.kansultatsiya{
+    width: 300px;
+    height: 350px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px rgb(85, 85, 85);
+    padding: 20px
+}
+
+input{
+    outline: none;
+    padding: 10px 50px;
+    border-radius: 20px;
 }
 
 
 
-.bbbb {
-    padding: 10px 18px;
-    border: none;
-    background-color: #ffffff;
-    color: #0c27f3;
-    border-radius: 5px;
-    cursor: pointer;
+
+.tags{
+    padding: 40px 60px;
+    display: grid;
+    width: 100%;
+    grid-template-columns: repeat(3, max-content);
+    gap: 25px 35px;
 }
 
+/* umumiy */
+.tag{
+    padding: 12px 30px;
+    border-radius: 999px;
+    font-size: 16px;
+    font-weight: 500;
+    white-space: nowrap;
+}
 
-.bbbb1 {
-    padding: 10px 18px;
-    border: 1 px solid #ffffff;
-    background-color: #0c27f3;
+/* oq */
+.fill{
+    background: #fff;
+    color: #3f55e0;
+}
+
+/* border */
+.outline{
+    border: 2px solid #fff;
+    color: #fff;
+}
+
+/* rasmga o‘xshash qiyalik */
+.r1{ transform: rotate(-6deg); }
+.r2{ transform: rotate(6deg); }
+.r3{ transform: rotate(-6deg); }
+
+.r4{ transform: rotate(6deg); }
+.r5{ transform: rotate(-6deg); }
+.r6{ transform: rotate(6deg); }
+
+
+.buttonlar{
+    padding: 10px 20px;
+    border-radius: 20px;
+    background-color: #4a5bdc;
     color: #ffffff;
-    border-radius: 5px;
+    border: none;
+    align-items: flex-end;
+    text-align: center;
+    margin-top: 45px;
+    width: 100%;
     cursor: pointer;
-    transform: rotateX('12deg');
 }
+
+
+.buttonlar:hover{
+    background-color: #ffffff;
+    color: #4a5bdc;
+}
+
+
+
+.savollar{
+    max-width: 600px;
+    margin: auto;
+    text-align: center;
+    margin-top: 100px;
+
+}
+
+
+.it-sohasi{
+    width: 100%;
+    height: 50px;
+    background-color: rgb(236, 235, 235);
+    border: none;
+    border-radius: 20px;
+    color: #4a5bdc;
+    font-size: 25px;
+
+}
+
+
 
 
 /* ===================== TO'LIQ RESPONSIV MEDIA QISMI ===================== */
 
-@media (max-width: 1150px) {
-
-    /* "Nega bizni tanlashdi" qismidagi zinapoyani yig'ish */
-    .home {
-        height: auto;
-        display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 20px;
-        padding: 40px 20px;
+@media (max-width: 1200px) {
+    .container {
+        padding: 0 40px;
     }
 
-    .salom1,
-    .salom2,
-    .salom3,
-    .salom4 {
-        position: static !important;
-        width: 100%;
-        max-width: 320px;
-        margin: 0 !important;
+    .display-flex {
+        flex-wrap: wrap;
     }
 }
+@media (max-width: 992px) {
 
-@media (max-width: 950px) {
-
-    /* Header qismi */
-    nav ul,
-    .contact,
-    header .button {
-        display: none;
-        /* Standart menyuni yashirish */
+    /* TAGS + KONSULTATSIYA */
+    .tags {
+        grid-template-columns: repeat(2, max-content);
+        justify-content: center;
     }
 
-    .hamburger {
-        display: block;
-    }
-
-    /* Hero qismi (Rasm va Sidebar) */
-    .ohirgisi {
-        flex-direction: column;
-        align-items: center;
-        gap: 30px;
-    }
-
-    .rasim,
-    .box,
-    .footer {
-        width: 100% !important;
-        max-width: 550px;
-        height: auto;
-        min-height: 350px;
-    }
-
-    .btn {
-        position: static;
-        width: 100%;
-        margin-top: 20px;
-        left: 0;
-    }
-
-    /* Coworking va Rasmlar */
-    .flex,
-    .display-flex {
-        flex-direction: column;
-        align-items: center;
-        gap: 20px;
-    }
-
-    .img,
-    .img2,
-    .harita,
-    .div {
-        width: 100% !important;
-        height: auto !important;
-    }
-
-    /* Kurslar kartalari */
-    .kurslar {
-        height: auto !important;
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-        padding: 50px 20px;
-    }
-
-    .course-card {
-        width: 100%;
-        max-width: 400px;
+    .kansultatsiya {
+        width: 400px; /* sen aytgandek */
         margin: 0 auto;
     }
 
-    /* Video va Kompaniyalar */
-    .vedio {
-        width: 100% !important;
-        height: auto;
-    }
-
-    .width {
-        width: 100% !important;
-        margin: 0 !important;
-        text-align: center;
-    }
-
-    .kampaniyalar,
-    .kampaniyalar1,
-    .kampaniyalar2 {
-        width: 130px;
-        margin: 10px;
+    .display-flex {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
     }
 }
 
-@media (max-width: 500px) {
 
-    /* Juda kichik ekranlar (Telefonlar) */
-    main h1,
-    .h1,
-    .h2 {
-        font-size: 22px !important;
+@media (max-width: 768px) {
+
+    .tags {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        padding: 30px 20px;
     }
 
-    .p1,
-    .p2 {
-        padding: 15px;
+    .tag {
+        width: fit-content;
+        text-align: center;
     }
 
-    .box a {
-        font-size: 12px;
-        padding: 6px;
+    .kansultatsiya {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    input {
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .tags {
+        gap: 15px;
+    }
+
+    .tag {
+        font-size: 14px;
+        padding: 10px 22px;
+    }
+
+    .kansultatsiya h1 {
+        font-size: 22px;
+    }
+
+    .kansultatsiya p {
+        font-size: 14px;
     }
 }
