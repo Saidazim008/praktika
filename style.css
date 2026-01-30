@@ -8,8 +8,8 @@
 /* ===================== BODY ===================== */
 body {
     font-family: Arial, sans-serif;
-    max-width: 1200px;
-    margin: auto;
+
+    /* margin: auto;  max-width: 1200px; */
 }
 
 .container {
@@ -17,6 +17,13 @@ body {
     display: flex;
     flex-wrap: wrap;
     margin: auto;
+}
+
+.flex-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    /* elementlar kichik ekranda pastga tushadi */
+    gap: var(--gap-20);
 }
 
 
@@ -53,6 +60,8 @@ body {
 header {
     width: 100%;
     position: fixed;
+    height: 85px;
+    padding-bottom: 10px;
     top: 0;
     left: 0;
     background-color: white;
@@ -71,9 +80,13 @@ header {
 }
 
 header img {
-    width: 90px;
-    height: 60px;
-    object-fit: cover;
+    max-width: 100px;
+    width: 100%;
+
+
+    &:hover {
+        transform: scale(1.12);
+    }
 }
 
 /* ===================== NAV ===================== */
@@ -104,12 +117,6 @@ nav ul li:focus {
     margin-left: 50px;
 }
 
-.max-width {
-    max-width: 1300px;
-    margin: 0 auto;
-
-
-}
 
 /* ===================== BUTTON ===================== */
 .button {
@@ -127,17 +134,21 @@ nav ul li:focus {
 
 /* ===================== MAIN ===================== */
 main {
-    max-width: 1200px;
-    margin: 100px auto 0;
+
+
     padding: 0 20px;
     width: 1000px;
     text-align: center;
+    align-items: center;
 }
 
 main h1 {
     font-size: 36px;
     line-height: 1.4;
     color: #4a5bdc;
+    margin-top: 100px;
+    text-align: center;
+    margin-left: 130px;
 }
 
 /* ===================== OHIRGISI SECTION ===================== */
@@ -223,8 +234,19 @@ main h1 {
 }
 
 .text {
-    margin-top: 80px;
+    font-size: clamp(18px, 2vw, 30px);
+    /* ekran kattaligiga mos o‘zgaradi */
+    max-width: 800px;
+    margin: auto;
+    text-align: center;
 }
+
+:root {
+    --gap-10: clamp(6px, 1vw, 10px);
+    --gap-20: clamp(12px, 2vw, 20px);
+    --gap-30: clamp(18px, 3vw, 30px);
+}
+
 
 .btn {
     background-color: #4a5bdc;
@@ -290,14 +312,19 @@ main h1 {
 
 
 .menu-box {
-    width: 260px;
     background: #3f51e3;
+    width: 260px;
+    height: 410px;
     padding: 20px;
     border-radius: 18px;
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 2px;
     align-items: flex-start;
+    text-align: left;
+    padding-top: 54px;
+    padding-bottom: 6px;
+
 }
 
 .menu-box button {
@@ -388,10 +415,11 @@ main h1 {
 .kurslar {
 
     width: 100%;
-    height: 260vh;
+    height: 290vh;
     background-color: #0c27f3;
     padding: 50px;
     margin-bottom: 100px;
+    cursor: pointer;
 
 
 }
@@ -535,8 +563,8 @@ main h1 {
     line-height: 1.4;
     color: #4a5bdc;
     text-align: center;
-    margin-bottom: 80px;
-    margin-top: 20px;
+    margin-bottom: 70px;
+    margin-top: 30px;
 
 
 }
@@ -558,14 +586,14 @@ main h1 {
 }
 
 .img {
-    width: 600px;
-    height: 600px;
+    width: 580px;
+    height: 580px;
     border-radius: 20px;
 }
 
 .img2 {
     width: 500px;
-    height: 300px;
+    height: 280px;
     border-radius: 20px;
 }
 
@@ -584,7 +612,7 @@ main h1 {
     background-color: #4a5bdc;
     margin-top: 100px;
     color: #ffffff;
-    padding: 20px;
+    /* padding: 20px; */
 
 }
 
@@ -596,19 +624,27 @@ main h1 {
     color: black;
     border-radius: 20px;
     text-align: start;
-    padding: 20px;
+    /* padding: 20px; */
 }
 
 
 .p2 {
-    width: 450px;
-    height: 300px;
+    width: 600px;
+    height: 240px;
     background-color: #ffffff;
     color: black;
     border-radius: 20px;
     text-align: start;
-    padding: 20px;
+    padding: 0px 20px;
 }
+
+.tatil {
+    width: 440px;
+   
+}
+
+
+
 
 
 .h3 {
@@ -616,10 +652,39 @@ main h1 {
     line-height: 1.4;
     color: #ffffff;
     text-align: center;
-    margin-bottom: 100px;
+    margin-top: 20px;
+    margin-bottom: 80px;
     border-radius: 20px;
 
 
+}
+
+
+.h4 {
+
+    font-size: 36px;
+    line-height: 1.4;
+    color: #4a5bdc;
+    margin-top: 50px;
+
+   
+}
+
+.top{
+margin-top: 50px;}
+
+.talim{
+    max-width: 300px;
+    margin-left: 250px;
+}
+
+
+
+.talim2 {
+    max-width: 160px;
+    max-height: 160px;
+    margin-left: 250px;
+    transform: rotateY('-100');
 }
 
 
@@ -656,23 +721,31 @@ main h1 {
 
 
 .kampaniyalar {
-    width: 200px;
-    height: 100px;
-
-}
-
-.kampaniyalar2 {
-    width: 250px;
-    height: 150px;
+    max-width: 100px;
 
 }
 
 
 .kampaniyalar1 {
-    width: 150px;
-    height: 150px;
-    border-radius: 50%
+    max-width: 150px;
+
+
 }
+
+.kampaniyalar2 {
+    max-width: 100px;
+    border-radius: 50%;
+
+}
+
+
+.kampaniyalar3 {
+    max-width: 190px;
+
+
+}
+
+/* ================= */
 
 .magin1 {
     margin-top: 50px;
@@ -713,7 +786,7 @@ main h1 {
 .ruyxat {
     width: 100%;
     height: 100vh;
-    background-color: #4a5bdc;
+    background-color: blue;
     margin-top: 100px;
     color: #ffffff;
     /* display: flex;
@@ -721,93 +794,90 @@ main h1 {
 
 }
 
-.kansultatsiya{
-    width: 300px;
-    height: 350px;
+.kansultatsiya {
+    width: 400px;
+    height: 400px;
     border-radius: 20px;
     box-shadow: 0px 0px 10px rgb(85, 85, 85);
-    padding: 20px
+    padding: 20px;
+    background-color: #5f6fe7;
+
+
 }
 
-input{
+input {
     outline: none;
     padding: 10px 50px;
-    border-radius: 20px;
-}
-
-
-
-
-.tags{
-    padding: 40px 60px;
-    display: grid;
+    border-radius: 10px;
     width: 100%;
-    grid-template-columns: repeat(3, max-content);
-    gap: 25px 35px;
-}
-
-/* umumiy */
-.tag{
-    padding: 12px 30px;
-    border-radius: 999px;
-    font-size: 16px;
-    font-weight: 500;
-    white-space: nowrap;
-}
-
-/* oq */
-.fill{
-    background: #fff;
-    color: #3f55e0;
-}
-
-/* border */
-.outline{
-    border: 2px solid #fff;
-    color: #fff;
-}
-
-/* rasmga o‘xshash qiyalik */
-.r1{ transform: rotate(-6deg); }
-.r2{ transform: rotate(6deg); }
-.r3{ transform: rotate(-6deg); }
-
-.r4{ transform: rotate(6deg); }
-.r5{ transform: rotate(-6deg); }
-.r6{ transform: rotate(6deg); }
-
-
-.buttonlar{
-    padding: 10px 20px;
-    border-radius: 20px;
-    background-color: #4a5bdc;
-    color: #ffffff;
     border: none;
+}
+
+
+
+
+.buttonlar {
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: #5f6fe7;
+    color: #ffffff;
+    border: 1px solid white;
     align-items: flex-end;
     text-align: center;
-    margin-top: 45px;
+    margin-top: 105px;
     width: 100%;
     cursor: pointer;
 }
 
 
-.buttonlar:hover{
+.buttonlar:hover {
     background-color: #ffffff;
+    color: #5f6fe7;
+}
+
+/* savollar */
+
+.h4 {
+    text-align: center;
+    font-size: 30px;
     color: #4a5bdc;
+    margin-left: 450px;
+    margin-top: 100px;
 }
 
 
 
-.savollar{
-    max-width: 600px;
+.savollar {
+    max-width: 800px;
     margin: auto;
     text-align: center;
     margin-top: 100px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    height: 100vh;
+    margin-left: 300px;
+
+}
+
+.katta-karnay {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.karnay {
+    max-width: 500px;
+    width: 100%;
+    margin-top: 200px;
+    margin-left: 100px;
 
 }
 
 
-.it-sohasi{
+
+.it-sohasi {
     width: 100%;
     height: 50px;
     background-color: rgb(236, 235, 235);
@@ -815,84 +885,393 @@ input{
     border-radius: 20px;
     color: #4a5bdc;
     font-size: 25px;
+    padding: 10px;
 
 }
+
+.samalyot{
+    max-width: 250px;
+    max-height: 250px;
+    margin-left: 200px;
+}
+
+
+.buttons {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: var(--gap-20);
+     /* margin-top: 150px; */
+}
+
+.buttons-btn {
+    border-radius: 18px;
+    padding: 15px 30px;
+    border: 1px solid var(--wait-color);
+}
+
+.white,
+.transparent {
+    margin: 8px;
+    /* orasini ochadi */
+}
+
+
+.white {
+    background-color: white;
+    color: blue;
+    font-size: 16px;
+    transition: all .4s ease;
+    transform: rotate(5deg);
+}
+
+.white:hover {
+    background-color: blue;
+    color: white;
+}
+
+.transparent {
+    background-color: blue;
+    color: white;
+    font-size: 16px;
+    transition: all .4s ease;
+    transform: rotate(-5deg);
+    border: 1px solid white;
+}
+
+.transparent:hover {
+    background-color: white;
+    color: blue;
+}
+
+
+/* ? contact */
+
+.baground {
+    width: 100%;
+    height: 50vh;
+    background-color: blue;
+    color: white;
+    padding: 20px;
+
+    & a {
+        color: white;
+    }
+
+    & img {
+        color: white;
+    }
+
+    & a {
+        text-decoration: none;
+    }
+
+    & a:hover {
+        text-decoration: underline;
+
+    }
+
+}
+
+.navigatsiya {
+    height: 100px;
+}
+
+.display {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.rasim-qismi {
+    max-width: 300px;
+}
+
+
+.rasim-qismi img {
+    max-width: 150px;
+}
+
+.iconca {
+    padding: 4px;
+    border: 1px solid white;
+    border-radius: 5px;
+    color: white;
+
+}
+
+.iconca:hover {
+    background-color: white;
+    color: blue;
+}
+
+
 
 
 
 
 /* ===================== TO'LIQ RESPONSIV MEDIA QISMI ===================== */
+/* @media (max-width: 1200px) {
+    .text {
+        margin-left: 50px;
+        margin-right: 50px;
+    }
+
+}
+
+@media (max-width: 900px) {
+    .text {
+        font-size: var(--font-size-25);
+        margin: 20px;
+    }
+   
+    header img {
+        max-width: 100px;
+    }
+
+    header ul {
+        display: none;
+    }
+    
+}
+
+@media (max-width: 600px) {
+    header button {
+        padding: 8px 16px;
+        font-size: var(--font-size-18);
+    }
+} */
+
+/* ===================== TO'LIQ RESPONSIV MEDIA QISMI ===================== */
+@media (max-width: 1300px) {
+    .max-width {
+        padding: 0 20px;
+    }
+}
 
 @media (max-width: 1200px) {
-    .container {
-        padding: 0 40px;
-    }
 
-    .display-flex {
-        flex-wrap: wrap;
+    .home,
+    main,
+    .ohirgisi,
+    .kurslar,
+    .coverking,
+    .matin {
+        padding: 0 15px;
     }
 }
-@media (max-width: 992px) {
 
-    /* TAGS + KONSULTATSIYA */
-    .tags {
-        grid-template-columns: repeat(2, max-content);
-        justify-content: center;
-    }
+@media (max-width: 1000px) {
 
-    .kansultatsiya {
-        width: 400px; /* sen aytgandek */
-        margin: 0 auto;
-    }
-
-    .display-flex {
+    .flex-wrap,
+    .ohirgisi,
+    .rasimlar,
+    .KURS,
+    .KURS1 {
         flex-direction: column;
         align-items: center;
-        gap: 40px;
-    }
-}
-
-
-@media (max-width: 768px) {
-
-    .tags {
-        grid-template-columns: 1fr;
-        justify-items: center;
-        padding: 30px 20px;
+        gap: var(--gap-20);
     }
 
-    .tag {
-        width: fit-content;
-        text-align: center;
+    nav ul {
+        margin-left: 0;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
     }
 
+    .salom1,
+    .salom2,
+    .salom3,
+    .salom4 {
+        left: 50%;
+        transform: translate(-50%, -50%);
+        margin-top: 20px;
+    }
+
+    .kurslar {
+        height: auto;
+    }
+
+    .course-list {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .course-card {
+        width: 90%;
+        margin-bottom: 30px;
+    }
+
+    .p1,
+    .p2,
+    .vedio,
+    .img,
+    .img2,
+    .harita,
+    .div,
+    .it,
     .kansultatsiya {
-        width: 100%;
-        max-width: 400px;
-    }
-
-    input {
-        width: 100%;
+        width: 90%;
+        height: auto;
+        margin: auto;
+        margin-bottom: 20px;
     }
 }
 
-
-@media (max-width: 480px) {
-
-    .tags {
-        gap: 15px;
+@media (max-width: 900px) {
+    header img {
+        max-width: 100px;
     }
 
-    .tag {
-        font-size: 14px;
-        padding: 10px 22px;
+    .text {
+        font-size: 25px;
+        padding: 0 15px;
+        margin-left: 0;
     }
 
-    .kansultatsiya h1 {
+    .h4 {
+        margin-left: 0;
+        font-size: 25px;
+    }
+
+    .buttons {
+        grid-template-columns: 1fr 1fr;
+        gap: var(--gap-15);
+    }
+
+    nav ul {
+        display: none;
+    }
+
+    .home {
+        margin-top: 120px;
+    }
+}
+
+@media (max-width: 600px) {
+    header button {
+        padding: 8px 16px;
+        font-size: 16px;
+    }
+
+    .text {
         font-size: 22px;
     }
 
-    .kansultatsiya p {
-        font-size: 14px;
+    .buttons {
+        grid-template-columns: 1fr;
+        gap: var(--gap-10);
+    }
+
+    .ohirgisi,
+    .flex-wrap,
+    .rasimlar,
+    .KURS,
+    .KURS1 {
+        gap: var(--gap-15);
+    }
+
+    .salom1,
+    .salom2,
+    .salom3,
+    .salom4 {
+        width: 90%;
+        left: 50%;
+        top: auto;
+        transform: translateX(-50%);
+        margin-top: 20px;
+    }
+}
+
+@media (max-width: 400px) {
+    .text {
+        font-size: 20px;
+        padding: 0 10px;
+    }
+
+    .max-width {
+        padding: 0 10px;
+    }
+
+    main h1,
+    .h1,
+    .h2,
+    .h3 {
+        font-size: clamp(20px, 5vw, 28px);
+    }
+
+    .course-card {
+        width: 95%;
+        padding: 20px;
+    }
+}
+
+
+
+/* SALOM QISMI RESPONSIV */
+@media (max-width: 1000px) {
+    .home {
+        display: flex;
+        flex-direction: column;
+        /* pastga tushadi */
+        align-items: center;
+        gap: var(--gap-20);
+        /* elementlar orasidagi bo‘shliq */
+        height: auto;
+        margin-top: 150px;
+    }
+
+    .salom1,
+    .salom2,
+    .salom3,
+    .salom4 {
+        position: static;
+        /* absolute ni o‘chiramiz */
+        width: 80%;
+        /* responsive */
+        max-width: 350px;
+        margin: 0 auto;
+        /* markazlashtirish */
+        transform: none;
+        /* translate o‘chiriladi */
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .salom1,
+    .salom2,
+    .salom3,
+    .salom4 {
+        width: 95%;
+        padding: 15px;
+    }
+}
+
+
+/* VIDEO QISMI RESPONSIV */
+@media (max-width: 1000px) {
+    .vedio {
+        position: static;
+        /* absolute ni olib tashlaymiz */
+        width: 80%;
+        /* responsive */
+        max-width: 350px;
+        margin: 0 auto;
+        /* markazlashtirish */
+        transform: none;
+        /* translate o‘chiriladi */
+        margin-bottom: 30px;
+        /* pastga bo‘shliq */
+    }
+}
+
+@media (max-width: 600px) {
+    .vedio {
+        width: 95%;
+        height: auto;
+        /* balandlik moslashadi */
     }
 }
